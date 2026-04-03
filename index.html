@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vulps Development | Safer. Smarter. Closer.</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d0d0d;
+        }
+        html { scroll-behavior: smooth; }
+
+        .hero-bg {
+            background-image:
+                linear-gradient(rgba(13, 13, 13, 0.75), rgba(13, 13, 13, 1)),
+                url('https://raw.githubusercontent.com/Vulps22/vulps.co.uk/main/img/web-banner.png');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .brand-gradient {
+            background: linear-gradient(135deg, #f97316, #fbbf24);
+        }
+
+        .brand-text {
+            background: linear-gradient(135deg, #f97316, #fbbf24);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #f97316, #fbbf24);
+            color: #0d0d0d;
+            font-weight: 700;
+            padding: 0.75rem 2rem;
+            border-radius: 0.5rem;
+            transition: opacity 0.2s, transform 0.2s;
+            display: inline-block;
+        }
+        .btn-primary:hover { opacity: 0.9; transform: scale(1.03); }
+
+        .btn-secondary {
+            border: 2px solid #f97316;
+            color: #f97316;
+            font-weight: 600;
+            padding: 0.75rem 2rem;
+            border-radius: 0.5rem;
+            transition: background 0.2s, color 0.2s;
+            display: inline-block;
+        }
+        .btn-secondary:hover { background: #f97316; color: #0d0d0d; }
+
+        .card {
+            background: #111827;
+            border: 1px solid #1f2937;
+            border-radius: 0.75rem;
+            transition: border-color 0.2s, transform 0.2s;
+        }
+        .card:hover { border-color: #f97316; transform: translateY(-4px); }
+
+        .pillar-safer  { border-top: 3px solid #f97316; }
+        .pillar-smarter { border-top: 3px solid #fbbf24; }
+        .pillar-closer { border-top: 3px solid #fb923c; }
+
+        .status-dot {
+            width: 8px; height: 8px;
+            background: #22c55e;
+            border-radius: 50%;
+            display: inline-block;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.4; }
+        }
+    </style>
+</head>
+<body class="text-gray-200">
+
+    <!-- Navigation -->
+    <header class="sticky top-0 z-50 bg-black/80 backdrop-blur-sm border-b border-gray-800">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="flex items-center space-x-3">
+                <img src="img/vd-logo.png" alt="Vulps Development" class="h-10 w-auto"
+                     onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                <span class="hidden items-center space-x-2">
+                    <span class="text-xl font-bold text-white">Vulps</span>
+                    <span class="text-xl font-bold brand-text">Development</span>
+                </span>
+                <span class="text-xl font-bold text-white">Vulps <span class="brand-text">Development</span></span>
+            </a>
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="products/" class="text-gray-300 hover:text-white transition-colors">Products</a>
+                <a href="about.html" class="text-gray-300 hover:text-white transition-colors">Mission</a>
+                <a href="https://status.vulps.co.uk" target="_blank" class="flex items-center space-x-2 text-gray-300 hover:text-white transition-colors">
+                    <span class="status-dot"></span>
+                    <span>Status</span>
+                </a>
+                <a href="https://discord.vulps.co.uk" target="_blank" class="btn-primary text-sm py-2 px-4">
+                    Join Community
+                </a>
+            </div>
+            <div class="md:hidden">
+                <a href="https://discord.vulps.co.uk" target="_blank" class="btn-primary text-sm py-2 px-4">Discord</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero -->
+        <section class="hero-bg min-h-screen flex items-center">
+            <div class="container mx-auto px-6 py-32 text-center">
+                <p class="text-sm font-semibold tracking-widest text-orange-400 uppercase mb-4">Independent Product Studio</p>
+                <h1 class="text-5xl md:text-7xl font-extrabold text-white leading-tight mb-6">
+                    Safer. <span style="color:#fbbf24">Smarter.</span> <span style="color:#f97316">Closer.</span>
+                </h1>
+                <p class="text-lg md:text-xl text-gray-300 max-w-2xl mx-auto mb-10">
+                    We build tools that make digital spaces more secure, remove everyday friction, and help people find their people.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="products/" class="btn-primary">Browse Products</a>
+                    <a href="https://discord.vulps.co.uk" target="_blank" class="btn-secondary">Join Community</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products -->
+        <section id="products" class="py-24 bg-gray-900/30">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-14">
+                    <h2 class="text-4xl font-bold text-white mb-3">Our Products</h2>
+                    <p class="text-gray-400 max-w-xl mx-auto">Three bots. Thousands of communities. All built around one idea — the internet should be better.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                    <!-- Project Encourage -->
+                    <div class="card overflow-hidden flex flex-col">
+                        <img src="img/encourage-banner.png" alt="Truth Or Dare Online 18+"
+                             class="w-full h-44 object-cover"
+                             onerror="this.style.background='linear-gradient(135deg,#f97316,#fbbf24)'; this.style.height='176px'">
+                        <div class="p-6 flex flex-col flex-1">
+                            <div class="flex items-center justify-between mb-2">
+                                <h3 class="text-xl font-bold text-white">Truth Or Dare Online 18+</h3>
+                                <span class="text-xs font-semibold bg-orange-500/20 text-orange-400 px-2 py-1 rounded-full">11,600+ servers</span>
+                            </div>
+                            <p class="text-gray-400 text-sm mb-6 flex-1">
+                                Every truth. Every dare. Written by real users. Truth Or Dare Online is the only adult T&amp;D bot on Discord where the entire content pool is user-generated — submitted, screened, and approved by our moderation team before it ever reaches a server.
+                            </p>
+                            <div class="flex gap-3 mt-auto">
+                                <a href="https://spicy.vulps.co.uk" target="_blank" class="btn-primary text-sm py-2 px-4 flex-1 text-center">Add to Server</a>
+                                <a href="products/encourage.html" class="btn-secondary text-sm py-2 px-4 flex-1 text-center">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timey Zoney -->
+                    <div class="card overflow-hidden flex flex-col">
+                        <img src="img/timey-zoney.png" alt="Timey Zoney"
+                             class="w-full h-44 object-cover"
+                             onerror="this.style.background='linear-gradient(135deg,#fbbf24,#f59e0b)'; this.style.height='176px'">
+                        <div class="p-6 flex flex-col flex-1">
+                            <div class="flex items-center justify-between mb-2">
+                                <h3 class="text-xl font-bold text-white">Timey Zoney</h3>
+                                <span class="text-xs font-semibold bg-amber-500/20 text-amber-400 px-2 py-1 rounded-full">Live</span>
+                            </div>
+                            <p class="text-gray-400 text-sm mb-6 flex-1">
+                                Stop doing timezone maths. Timey Zoney automatically manages timezone displays in member nicknames across every shared server, with full DST support.
+                            </p>
+                            <div class="flex gap-3 mt-auto">
+                                <a href="https://timey.vulps.co.uk" target="_blank" class="btn-primary text-sm py-2 px-4 flex-1 text-center">Add to Server</a>
+                                <a href="products/timey.html" class="btn-secondary text-sm py-2 px-4 flex-1 text-center">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Shelf -->
+                    <div class="card overflow-hidden flex flex-col">
+                        <img src="img/lfgamesync-banner.png" alt="Shelf"
+                             class="w-full h-44 object-cover"
+                             onerror="this.style.background='linear-gradient(135deg,#fb923c,#f97316)'; this.style.height='176px'">
+                        <div class="p-6 flex flex-col flex-1">
+                            <div class="flex items-center justify-between mb-2">
+                                <h3 class="text-xl font-bold text-white">Shelf</h3>
+                                <span class="text-xs font-semibold bg-gray-500/20 text-gray-400 px-2 py-1 rounded-full">Rebrand incoming</span>
+                            </div>
+                            <p class="text-gray-400 text-sm mb-6 flex-1">
+                                Sync your game library with Discord and find teammates who actually play what you play. LFG without the noise — formerly LFGameSync, now Shelf.
+                            </p>
+                            <div class="flex gap-3 mt-auto">
+                                <a href="https://shelf.vulps.co.uk" target="_blank" class="btn-primary text-sm py-2 px-4 flex-1 text-center">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Mission -->
+        <section id="mission" class="py-24 bg-black">
+            <div class="container mx-auto px-6">
+                <div class="max-w-3xl mx-auto text-center mb-16">
+                    <h2 class="text-4xl font-bold text-white mb-6">Our Mission</h2>
+                    <p class="text-gray-300 text-lg leading-relaxed mb-4">
+                        Truly great software leaves the world better, or more enjoyable, for everyday people. That's the bar we hold ourselves to — and it shapes every decision we make, from what we build to how we charge for it.
+                    </p>
+                    <p class="text-gray-400 leading-relaxed">
+                        Vulps Development is an independent studio. Every project exists because we spotted a gap, felt the friction personally, or saw a community that deserved better tools than it had.
+                    </p>
+                </div>
+
+                <!-- Pillars -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                    <div class="card pillar-safer p-8">
+                        <h3 class="text-2xl font-bold mb-3" style="color:#f97316">Safer</h3>
+                        <p class="text-gray-400 leading-relaxed">
+                            Digital spaces should be secure. Whether that means stepping into unmoderated territory to build heavily protected adult environments, or fiercely keeping children out of spaces they shouldn't be — we write code that prioritises user safety above all else.
+                        </p>
+                    </div>
+                    <div class="card pillar-smarter p-8">
+                        <h3 class="text-2xl font-bold mb-3" style="color:#fbbf24">Smarter</h3>
+                        <p class="text-gray-400 leading-relaxed">
+                            Good software removes everyday friction. We build clever quality-of-life tools — like seamless cross-timezone syncing and DST tracking — so communities can stop doing maths and get back to actually hanging out.
+                        </p>
+                    </div>
+                    <div class="card pillar-closer p-8">
+                        <h3 class="text-2xl font-bold mb-3" style="color:#fb923c">Closer</h3>
+                        <p class="text-gray-400 leading-relaxed">
+                            The internet can be isolating. We build tools that bridge the gap, helping introverts and everyday gamers find their people, sync up, and build genuine connections.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Pricing note -->
+                <div class="max-w-3xl mx-auto mt-16 text-center">
+                    <p class="text-sm font-semibold tracking-widest text-orange-400 uppercase mb-3">Honest Code. Honest Pricing.</p>
+                    <p class="text-gray-400 leading-relaxed">
+                        Our monetisation exists to sustain the ecosystem — to pay the server bills, fairly compensate the people who grind behind the scenes, and allow us to keep building. We keep subscriptions significantly lower than industry standards so our tools stay in the hands of the people who need them.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Community -->
+        <section class="py-24 bg-gray-900/30">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-4xl font-bold text-white mb-4">Join the Community</h2>
+                <p class="text-gray-400 max-w-xl mx-auto mb-8">
+                    Get support, share feedback, and keep up with everything Vulps Development in our Discord server.
+                </p>
+                <a href="https://discord.vulps.co.uk" target="_blank" class="btn-primary text-lg">
+                    Join Discord
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black border-t border-gray-800">
+        <div class="container mx-auto px-6 py-10">
+            <div class="flex flex-col md:flex-row justify-between items-start gap-8">
+                <div>
+                    <p class="text-white font-bold text-lg mb-1">Vulps <span class="brand-text">Development</span></p>
+                    <p class="text-gray-500 text-sm">Safer. Smarter. Closer.</p>
+                </div>
+                <div class="flex flex-wrap gap-8 text-sm text-gray-400">
+                    <div>
+                        <p class="text-white font-semibold mb-2">Products</p>
+                        <ul class="space-y-1">
+                            <li><a href="https://spicy.vulps.co.uk" target="_blank" class="hover:text-orange-400 transition-colors">Project Encourage</a></li>
+                            <li><a href="https://timey.vulps.co.uk" target="_blank" class="hover:text-orange-400 transition-colors">Timey Zoney</a></li>
+                            <li><a href="https://shelf.vulps.co.uk" target="_blank" class="hover:text-orange-400 transition-colors">Shelf</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <p class="text-white font-semibold mb-2">Links</p>
+                        <ul class="space-y-1">
+                            <li><a href="https://discord.vulps.co.uk" target="_blank" class="hover:text-orange-400 transition-colors">Discord</a></li>
+                            <li><a href="https://status.vulps.co.uk" target="_blank" class="hover:text-orange-400 transition-colors">Status</a></li>
+                            <li><a href="https://github.com/Vulps22" target="_blank" class="hover:text-orange-400 transition-colors">GitHub</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-8 pt-6 border-t border-gray-800 text-center text-gray-600 text-sm">
+                &copy; <script>document.write(new Date().getFullYear())</script> Vulps Development. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

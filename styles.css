@@ -19,7 +19,13 @@ canvas { position: absolute; inset: 0; z-index: 1; }
 .content { position: relative; z-index: 10; text-align: center; max-width: 640px; padding-top: 2rem; }
 .eyebrow { font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: #f5a623; margin-bottom: 1rem; }
 .headline { font-size: clamp(36px, 6vw, 56px); font-weight: 500; color: #fff; line-height: 1.1; letter-spacing: -0.02em; margin-bottom: 1.25rem; }
-.headline span { color: #f5a623; }
+
+.headline-safer { color: #ffffff; }
+.headline-smarter { color: #fbbf24; }
+.headline-closer { color: #f97316; }
+
+/* Optional fallback to ensure color is visible in all browsers */
+.headline span { display: inline-block; }
 .subhead { font-size: 16px; color: rgba(255,255,255,0.55); line-height: 1.6; margin-bottom: 2rem; max-width: 480px; margin-left: auto; margin-right: auto; }
 .cta-row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
 .btn-primary { background: linear-gradient(135deg, #f97316, #fbbf24); color: #0d0d0d; font-weight: 700; padding: 0.75rem 2rem; border-radius: 0.5rem; transition: opacity 0.2s, transform 0.2s; display: inline-block; border: none; cursor: pointer; }
